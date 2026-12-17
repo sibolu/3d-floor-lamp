@@ -1,0 +1,17 @@
+# FreeCAD backup files
+*.FCStd1
+*.FCStd2
+*.FCBak
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# macOS clutter
+.DS_Store
+
+# Optional: uncomment below if you prefer not to track generated binary exports in git
+# exports/stl/*.stl
+# exports/step/*.step
+# exports/fcstd/*.FCStd
